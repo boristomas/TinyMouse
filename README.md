@@ -1,5 +1,7 @@
 # TinyMouse
 
+Youtube tutorial: [https://www.youtube.com/watch?v=BoBk4HEZj6w](url)
+
 A PlatformIO firmware for the WEMOS LOLIN S2 Mini that presents itself to Windows as a standard USB HID mouse.
 
 ## Behavior
